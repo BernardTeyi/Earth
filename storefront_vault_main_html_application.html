@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StoreFront Vault | Sovereign Gold &amp; Strategic Mineral Custody</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="min-h-screen bg-[#070B14] text-[#0F172A] antialiased selection:bg-[#F59E0B] selection:text-[#0F172A]">
+
+  <!-- Live Market & UK Custody Telemetry Top Bar -->
+  <div id="top-security-bar" class="bg-[#070B14]/95 backdrop-blur-md text-slate-200 text-xs border-b border-slate-800/90 relative z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <span class="relative flex h-2 w-2">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
+        </span>
+        <span class="font-medium">UK Sovereign Vaults Active • London Mayfair • City of London • Birmingham</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-4 text-[11px] sm:text-xs">
+        <span class="text-slate-400">Gold (Au 999.9): <strong class="text-white">£2,146.50 / oz</strong></span>
+        <span class="hidden md:inline text-slate-400">Platinum (Pt): <strong class="text-white">£812.40 / oz</strong></span>
+        <span class="hidden lg:inline text-slate-400">Neodymium (NdPr): <strong class="text-amber-300">£64,200 / t</strong></span>
+        <span class="text-emerald-400 font-semibold">100% Lloyd's Underwritten</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- PUBLIC WEBSITE                                                        -->
+  <!-- ===================================================================== -->
+  <div id="public-site" class="relative">
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-xs">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-4">
+        <a href="#" class="flex items-center gap-3 shrink-0 group">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-[#0F172A] via-[#1E293B] to-[#080D1A] p-1.5 flex items-center justify-center shadow-md ring-1 ring-amber-400/50 group-hover:ring-amber-400 transition-all">
+            <svg viewBox="0 0 48 48" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="StoreFront Vault Crest">
+              <defs>
+                <linearGradient id="sfvGoldOuter" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FDE68A" />
+                  <stop offset="50%" stop-color="#F59E0B" />
+                  <stop offset="100%" stop-color="#B45309" />
+                </linearGradient>
+                <linearGradient id="sfvGoldCore" x1="15" y1="14" x2="33" y2="34" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FEF3C7" />
+                  <stop offset="100%" stop-color="#D97706" />
+                </linearGradient>
+              </defs>
+              <path d="M24 3L41 10.5V23.5C41 34.2 33.7 41.8 24 45C14.3 41.8 7 34.2 7 23.5V10.5L24 3Z" stroke="url(#sfvGoldOuter)" stroke-width="2.6" fill="#0B1120" />
+              <circle cx="24" cy="24" r="10.5" stroke="url(#sfvGoldOuter)" stroke-width="1.8" stroke-dasharray="3 2" />
+              <polygon points="24,14.5 32.5,24 24,33.5 15.5,24" fill="url(#sfvGoldCore)" />
+              <polygon points="24,17.5 29.5,24 24,30.5 18.5,24" fill="#0F172A" />
+              <circle cx="24" cy="24" r="2.4" fill="#FDE68A" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-display font-extrabold text-base tracking-tight text-[#0F172A] block leading-none">STOREFRONT VAULT</span>
+            <span class="text-[11px] text-[#B45309] font-semibold tracking-wider">BULLION &amp; STRATEGIC MINERALS</span>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-700">
+          <a href="#minerals-showcase" class="hover:text-[#0F172A] transition-colors">Mineral Resources</a>
+          <a href="#services" class="hover:text-[#0F172A] transition-colors">Custody Services</a>
+          <a href="#how-it-works" class="hover:text-[#0F172A] transition-colors">How It Works</a>
+          <a href="#faq" class="hover:text-[#0F172A] transition-colors">FAQ</a>
+          <a href="#contact" class="hover:text-[#0F172A] transition-colors">Contact</a>
+        </nav>
+
+        <div class="hidden sm:flex items-center gap-2.5">
+          <button type="button" onclick="openAuthModal('login')" class="px-4 py-2 rounded-lg text-sm font-semibold text-[#0F172A] border border-slate-300 hover:bg-slate-100 transition-colors">
+            Log In
+          </button>
+          <button type="button" onclick="openAuthModal('signup')" class="px-4 py-2 rounded-lg text-sm font-semibold text-[#0F172A] bg-[#F59E0B] hover:bg-amber-400 transition-colors shadow-xs">
+            Create Account
+          </button>
+        </div>
+
+        <button type="button" onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg border border-slate-300 text-[#0F172A]" aria-label="Toggle menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Dropdown -->
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-3">
+        <div class="flex flex-col gap-2 text-sm font-medium text-slate-700">
+          <a href="#minerals-showcase" onclick="closeMobileMenu()" class="py-1.5">Mineral Resources</a>
+          <a href="#services" onclick="closeMobileMenu()" class="py-1.5">Custody Services</a>
+          <a href="#how-it-works" onclick="closeMobileMenu()" class="py-1.5">How It Works</a>
+          <a href="#faq" onclick="closeMobileMenu()" class="py-1.5">FAQ</a>
+          <a href="#contact" onclick="closeMobileMenu()" class="py-1.5">Contact</a>
+        </div>
+        <div class="pt-2 border-t border-slate-100 flex gap-2">
+          <button type="button" onclick="openAuthModal('login'); closeMobileMenu();" class="flex-1 py-2.5 rounded-lg text-sm font-semibold text-[#0F172A] border border-slate-300">Log In</button>
+          <button type="button" onclick="openAuthModal('signup'); closeMobileMenu();" class="flex-1 py-2.5 rounded-lg text-sm font-semibold text-[#0F172A] bg-[#F59E0B]">Create Account</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Sovereign Hero Section with Full-Bleed Hands & Gold Nuggets Backdrop -->
+    <section class="hero-backdrop-section text-white py-20 lg:py-28 border-b border-slate-800/90 relative overflow-hidden">
+      <!-- Background Image Layer -->
+      <div class="absolute inset-0 z-0 pointer-events-none">
+        <img
+          src="assets/731483164525015497_2.jfif"
+          onerror="this.onerror=null;this.src='assets/731483164525015497.jfif';"
+          alt="Sovereign gold nuggets held in hands backdrop"
+          class="w-full h-full object-cover object-center opacity-45 scale-105"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#060A12]/95 via-[#080D1A]/80 to-[#060A12]/70"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0B1120] via-transparent to-[#060A12]/60"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center relative z-10">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 backdrop-blur-md border border-amber-400/40 text-amber-300 text-xs font-semibold">
+            <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+            <span>Sovereign Vaulting • UK (£) &amp; US ($) Real-Time Settlement</span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] drop-shadow-sm">
+            Institutional Custody for <span class="gold-shimmer-text">Gold, Gemstones</span> &amp; Strategic Minerals
+          </h1>
+
+          <p class="text-slate-200 text-base sm:text-lg max-w-2xl leading-relaxed">
+            StoreFront Vault combines high-security UK segregated storage with instant real-time UK (£ GBP) and US ($ USD) payment clearing, direct client mineral deposits, and Lloyd's-backed provenance certificates.
+          </p>
+
+          <div class="flex flex-wrap gap-3.5 pt-2">
+            <button type="button" onclick="openAuthModal('signup')" class="px-6 py-3.5 rounded-xl bg-[#F59E0B] hover:bg-amber-400 text-[#0F172A] font-bold text-sm transition-all shadow-lg shadow-amber-500/20">
+              Open Vault Account →
+            </button>
+            <button type="button" onclick="openAuthModal('login')" class="px-6 py-3.5 rounded-xl bg-slate-900/75 hover:bg-slate-800/90 backdrop-blur-md border border-slate-600/80 text-white font-semibold text-sm transition-colors">
+              Client Log In
+            </button>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-700/70 max-w-xl">
+            <div>
+              <p class="font-display text-2xl font-extrabold text-amber-400">£4.8B+</p>
+              <p class="text-xs text-slate-300 mt-0.5">Vaulted Bullion &amp; Gems</p>
+            </div>
+            <div>
+              <p class="font-display text-2xl font-extrabold text-white">UK &amp; US</p>
+              <p class="text-xs text-slate-300 mt-0.5">Real-Time Rails</p>
+            </div>
+            <div>
+              <p class="font-display text-2xl font-extrabold text-emerald-400">100%</p>
+              <p class="text-xs text-slate-300 mt-0.5">Segregated Bailment</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-[#0E1526]/85 backdrop-blur-xl border border-slate-700/80 rounded-2xl p-6 sm:p-7 shadow-2xl shadow-black/60 space-y-5 relative">
+            <div class="absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-amber-400/80 to-transparent"></div>
+            <div class="flex items-center justify-between border-b border-slate-700/80 pb-4">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-amber-400 font-bold">Live Custody Telemetry</p>
+                <p class="font-display text-lg font-bold text-white mt-0.5">UK Vault Reserve Matrix</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-semibold">● API Online</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3.5">
+              <div class="bg-[#080D1A]/85 border border-slate-800 rounded-xl p-4">
+                <p class="text-xs text-slate-400">Gold Purity</p>
+                <p class="font-display text-xl font-extrabold text-amber-400 mt-1">999.9 Fine</p>
+                <p class="text-[11px] text-slate-400 mt-0.5">LBMA Good Delivery</p>
+              </div>
+              <div class="bg-[#080D1A]/85 border border-slate-800 rounded-xl p-4">
+                <p class="text-xs text-slate-400">Gems &amp; Minerals</p>
+                <p class="font-display text-xl font-extrabold text-sky-300 mt-1">GIA &amp; REE</p>
+                <p class="text-[11px] text-slate-400 mt-0.5">Sealed Vault Custody</p>
+              </div>
+            </div>
+
+            <div class="space-y-2 text-sm text-slate-200 bg-[#080D1A]/80 rounded-xl p-4 border border-slate-800/80">
+              <div class="flex items-center justify-between py-1 border-b border-slate-800/80">
+                <span class="text-slate-400">Real-Time Payments</span>
+                <span class="font-semibold text-white">UK FPS/CHAPS &amp; US Fedwire</span>
+              </div>
+              <div class="flex items-center justify-between py-1 border-b border-slate-800/80">
+                <span class="text-slate-400">Client Intake</span>
+                <span class="font-semibold text-white">Direct Mineral &amp; Bullion Deposit</span>
+              </div>
+              <div class="flex items-center justify-between py-1">
+                <span class="text-slate-400">Insurance Cover</span>
+                <span class="font-semibold text-white">100% Lloyd's Syndicate</span>
+              </div>
+            </div>
+
+            <button type="button" onclick="openDemoClientPortal()" class="w-full py-3.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/50 text-amber-300 font-bold text-sm transition-all">
+              Launch Sample Client Portal →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- MINERAL RESOURCES & PRECIOUS GEMS GALLERY SECTION                   -->
+    <!-- =================================================================== -->
+    <section id="minerals-showcase" class="py-16 lg:py-20 bg-[#0B1120] text-white border-b border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-12">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-widest text-amber-400">Vaulted Asset Classes</p>
+            <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-white mt-1.5">Gold Bullion, Precious Gemstones &amp; Mineral Specimens</h2>
+            <p class="text-slate-300 text-sm sm:text-base mt-2">
+              Engineered high-security compartments calibrated for alluvial gold nuggets, investment-grade diamonds, pigeon-blood rubies, and tourmaline mineral specimens.
+            </p>
+          </div>
+          <button type="button" onclick="openAuthModal('signup')" class="px-5 py-2.5 rounded-xl bg-amber-500/15 border border-amber-400/40 text-amber-300 hover:bg-amber-500/25 text-xs font-bold">
+            Deposit or Allocate Assets →
+          </button>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Card 1: Alluvial & Refined Gold Nuggets -->
+          <div class="mineral-card rounded-2xl bg-[#11192E] border border-slate-800 overflow-hidden flex flex-col">
+            <div class="relative h-48 overflow-hidden">
+              <img
+                src="assets/592364157239029937.jfif"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x420/11192E/F59E0B?text=Alluvial+Gold+Reserves';"
+                alt="Alluvial Gold Nuggets"
+                class="w-full h-full object-cover mineral-photo"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#11192E] via-transparent to-transparent"></div>
+              <span class="absolute bottom-2.5 left-4 text-[11px] font-mono uppercase text-amber-300 bg-slate-950/75 px-2.5 py-0.5 rounded-full border border-amber-400/30">Au • 999.9 Fine</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+              <div>
+                <h3 class="font-display text-lg font-bold text-white">Sovereign Gold Bullion &amp; Nuggets</h3>
+                <p class="text-xs text-slate-300 leading-relaxed mt-2">
+                  LBMA Good Delivery bars, 1kg cast ingots, and assayed alluvial gold lots stored in Mayfair &amp; City of London vaults.
+                </p>
+              </div>
+              <div class="pt-3 border-t border-slate-800 flex justify-between text-[11px] text-slate-400">
+                <span>Purity: <strong class="text-white">999.9 / 1000</strong></span>
+                <span>Assay: <strong class="text-amber-300">Ultrasonic</strong></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Investment-Grade Diamonds -->
+          <div class="mineral-card rounded-2xl bg-[#11192E] border border-slate-800 overflow-hidden flex flex-col">
+            <div class="relative h-48 overflow-hidden">
+              <img
+                src="assets/730990583314381791.jfif"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x420/11192E/7DD3FC?text=GIA+Cut+Diamonds';"
+                alt="Loose GIA Graded Diamonds"
+                class="w-full h-full object-cover mineral-photo"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#11192E] via-transparent to-transparent"></div>
+              <span class="absolute bottom-2.5 left-4 text-[11px] font-mono uppercase text-sky-300 bg-slate-950/75 px-2.5 py-0.5 rounded-full border border-sky-400/30">C • D–F Flawless</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+              <div>
+                <h3 class="font-display text-lg font-bold text-white">GIA-Certified Loose Diamonds</h3>
+                <p class="text-xs text-slate-300 leading-relaxed mt-2">
+                  Emerald, pear, cushion, and round-brilliant investment diamonds sealed with laser-inscribed GIA dossiers.
+                </p>
+              </div>
+              <div class="pt-3 border-t border-slate-800 flex justify-between text-[11px] text-slate-400">
+                <span>Origin: <strong class="text-white">Kimberley</strong></span>
+                <span>Vault: <strong class="text-sky-300">Mayfair Safe</strong></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Pigeon-Blood Rubies & High Jewelry -->
+          <div class="mineral-card rounded-2xl bg-[#11192E] border border-slate-800 overflow-hidden flex flex-col">
+            <div class="relative h-48 overflow-hidden">
+              <img
+                src="assets/892064638693457802.jfif"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x420/11192E/FDA4AF?text=Pigeon-Blood+Rubies';"
+                alt="High-Jewelry Ruby and Diamond Pieces"
+                class="w-full h-full object-cover mineral-photo"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#11192E] via-transparent to-transparent"></div>
+              <span class="absolute bottom-2.5 left-4 text-[11px] font-mono uppercase text-rose-300 bg-slate-950/75 px-2.5 py-0.5 rounded-full border border-rose-400/30">Al₂O₃ • Gübelin</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+              <div>
+                <h3 class="font-display text-lg font-bold text-white">Precious Rubies &amp; Heritage Pieces</h3>
+                <p class="text-xs text-slate-300 leading-relaxed mt-2">
+                  Unheated Burmese rubies and bespoke diamond estate pieces cataloged with 360° optical provenance records.
+                </p>
+              </div>
+              <div class="pt-3 border-t border-slate-800 flex justify-between text-[11px] text-slate-400">
+                <span>Lab: <strong class="text-white">SSEF / GIA</strong></span>
+                <span>Cover: <strong class="text-rose-300">100% Insured</strong></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: Tourmaline & Rare Crystal Specimens -->
+          <div class="mineral-card rounded-2xl bg-[#11192E] border border-slate-800 overflow-hidden flex flex-col">
+            <div class="relative h-48 overflow-hidden">
+              <img
+                src="assets/460141286945785165.jfif"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x420/11192E/34D399?text=Tourmaline+Crystal+Specimens';"
+                alt="Pink and Amber Tourmaline Crystal Cluster"
+                class="w-full h-full object-cover mineral-photo"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#11192E] via-transparent to-transparent"></div>
+              <span class="absolute bottom-2.5 left-4 text-[11px] font-mono uppercase text-emerald-300 bg-slate-950/75 px-2.5 py-0.5 rounded-full border border-emerald-400/30">REE &amp; Silicates</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+              <div>
+                <h3 class="font-display text-lg font-bold text-white">Crystalline Minerals &amp; Rare Earths</h3>
+                <p class="text-xs text-slate-300 leading-relaxed mt-2">
+                  Climate-stabilized museum &amp; industrial custody for tourmaline crystal clusters, neodymium oxides, and strategic minerals.
+                </p>
+              </div>
+              <div class="pt-3 border-t border-slate-800 flex justify-between text-[11px] text-slate-400">
+                <span>Humidity: <strong class="text-white">&lt; 35% RH</strong></span>
+                <span>Docs: <strong class="text-emerald-300">OECD Origin</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Services (Frosted Light Section over Subtle Dark Backdrop) -->
+    <section id="services" class="py-16 bg-[#F8FAFC]/95 backdrop-blur-sm">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10">
+          <p class="text-xs font-bold uppercase tracking-wider text-[#B45309]">Custody Architecture</p>
+          <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-[#0F172A] mt-1">Tailored Bullion &amp; Mineral Solutions</h2>
+          <p class="text-slate-600 mt-2">Designed for private wealth preservation, mineral producers, and corporate treasury operations.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-xs card-elevated space-y-3">
+            <div class="w-11 h-11 rounded-xl bg-[#0F172A] text-amber-400 flex items-center justify-center font-display font-extrabold text-sm">01</div>
+            <h3 class="font-display text-xl font-bold text-[#0F172A]">Segregated Physical Bailment</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Every ingot, coin tube, and sealed mineral drum is cataloged under your unique Vault ID with legal title remaining 100% yours.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-xs card-elevated space-y-3">
+            <div class="w-11 h-11 rounded-xl bg-[#0F172A] text-amber-400 flex items-center justify-center font-display font-extrabold text-sm">02</div>
+            <h3 class="font-display text-xl font-bold text-[#0F172A]">Real-Time UK &amp; US Settlement</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Instant webhook-verified deposits across UK Faster Payments, CHAPS, US Fedwire, ACH, and corporate card rails.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-xs card-elevated space-y-3">
+            <div class="w-11 h-11 rounded-xl bg-[#0F172A] text-amber-400 flex items-center justify-center font-display font-extrabold text-sm">03</div>
+            <h3 class="font-display text-xl font-bold text-[#0F172A]">Direct Mineral Intake &amp; Assay</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Schedule physical mineral or bullion intake directly from your Client Portal with XRF verification and digital vault certificates.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-16 bg-white border-y border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10">
+          <p class="text-xs font-bold uppercase tracking-wider text-[#B45309]">Onboarding &amp; Settlement</p>
+          <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-[#0F172A] mt-1">How StoreFront Vault Works</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="rounded-2xl bg-[#F8FAFC] border border-slate-200 p-6">
+            <span class="inline-block px-3 py-1 rounded-full bg-[#0F172A] text-amber-400 text-xs font-bold mb-3">Step 1</span>
+            <h3 class="font-display text-lg font-bold text-[#0F172A]">Open Your Vault Account</h3>
+            <p class="text-sm text-slate-600 mt-2">Create an individual or corporate account and enter your Client Overview dashboard immediately.</p>
+          </div>
+          <div class="rounded-2xl bg-[#F8FAFC] border border-slate-200 p-6">
+            <span class="inline-block px-3 py-1 rounded-full bg-[#0F172A] text-amber-400 text-xs font-bold mb-3">Step 2</span>
+            <h3 class="font-display text-lg font-bold text-[#0F172A]">Deposit Funds or Minerals</h3>
+            <p class="text-sm text-slate-600 mt-2">Fund via real-time UK (£) / US ($) payment rails or submit physical gold/mineral lots under Allocate &amp; Deposit.</p>
+          </div>
+          <div class="rounded-2xl bg-[#F8FAFC] border border-slate-200 p-6">
+            <span class="inline-block px-3 py-1 rounded-full bg-[#0F172A] text-amber-400 text-xs font-bold mb-3">Step 3</span>
+            <h3 class="font-display text-lg font-bold text-[#0F172A]">Verify &amp; Manage Holdings</h3>
+            <p class="text-sm text-slate-600 mt-2">Download Lloyd's insurance schedules, assay reports, and serial certificates anytime from your Document Vault.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-16 bg-[#F8FAFC]">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-8">
+          <p class="text-xs font-bold uppercase tracking-wider text-[#B45309]">Frequently Asked Questions</p>
+          <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-[#0F172A] mt-1">Custody &amp; Real-Time Payments FAQ</h2>
+        </div>
+
+        <div class="space-y-3">
+          <div class="border border-slate-200 rounded-xl bg-white overflow-hidden">
+            <button type="button" onclick="toggleFaq(0)" class="w-full px-5 py-4 text-left flex items-center justify-between font-semibold text-sm text-[#0F172A]">
+              <span>How does real-time UK (£) and US ($) payment settlement work?</span>
+              <span id="faq-icon-0" class="text-lg font-bold">+</span>
+            </button>
+            <div id="faq-body-0" class="hidden px-5 pb-4 text-sm text-slate-600">
+              Clients generate a unique Vault Payment Reference under Shipping &amp; Payment. When funds arrive via UK Faster Payments, CHAPS, US Fedwire, ACH, or Stripe/Card Checkout, a signed webhook posts to <code>/api/payments/webhook/</code> and credits Available Settlement Cash immediately.
+            </div>
+          </div>
+
+          <div class="border border-slate-200 rounded-xl bg-white overflow-hidden">
+            <button type="button" onclick="toggleFaq(1)" class="w-full px-5 py-4 text-left flex items-center justify-between font-semibold text-sm text-[#0F172A]">
+              <span>Can clients deposit physical minerals as well as allocate from cash?</span>
+              <span id="faq-icon-1" class="text-lg font-bold">+</span>
+            </button>
+            <div id="faq-body-1" class="hidden px-5 pb-4 text-sm text-slate-600">
+              Yes. Inside the Client Portal under <strong>Allocate &amp; Deposit</strong>, you can register physical mineral/bullion deposits (gold, PGMs, rare earths, doré, silver) or allocate new lots directly from your available cash balance.
+            </div>
+          </div>
+
+          <div class="border border-slate-200 rounded-xl bg-white overflow-hidden">
+            <button type="button" onclick="toggleFaq(2)" class="w-full px-5 py-4 text-left flex items-center justify-between font-semibold text-sm text-[#0F172A]">
+              <span>Is the Treasury Admin Portal separate from normal client views?</span>
+              <span id="faq-icon-2" class="text-lg font-bold">+</span>
+            </button>
+            <div id="faq-body-2" class="hidden px-5 pb-4 text-sm text-slate-600">
+              Yes. Standard clients never see admin navigation tabs. Treasury officers access controls either through the dedicated Django Admin backend (<code>/admin/</code>) or the restricted Treasury Sign-In gate.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-5 space-y-4">
+          <p class="text-xs font-bold uppercase tracking-wider text-[#B45309]">UK Custody Desk</p>
+          <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-[#0F172A]">Schedule a Vault Consultation</h2>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Speak directly with our London bullion and strategic minerals custody desk regarding segregated storage, armored logistics, or institutional escrow.
+          </p>
+          <div class="bg-[#F8FAFC] border border-slate-200 rounded-2xl p-5 space-y-2 text-sm">
+            <p><strong class="text-[#0F172A]">Mayfair Vault Desk:</strong> <span class="text-slate-600">24 Berkeley Square, London W1J 6HE</span></p>
+            <p><strong class="text-[#0F172A]">Email:</strong> <span class="text-slate-600">custody@storefrontvault.co.uk</span></p>
+            <p><strong class="text-[#0F172A]">Telephone:</strong> <span class="text-slate-600">+44 20 7946 0821</span></p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-[#F8FAFC] border border-slate-200 rounded-2xl p-6">
+          <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Full Name</label>
+                <input id="contact-name" type="text" required placeholder="Jane Doe" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Email Address</label>
+                <input id="contact-email" type="email" required placeholder="jane@company.co.uk" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Mineral or Vault Inquiry</label>
+              <textarea id="contact-message" rows="3" required placeholder="Describe your gold bullion, rare earth, or corporate escrow requirements..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm"></textarea>
+            </div>
+            <button type="submit" class="px-6 py-3 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-white font-semibold text-sm">
+              Submit Advisory Request
+            </button>
+            <p id="contact-feedback" class="hidden text-sm font-medium text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-2.5"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#080D1A] text-slate-300 py-12 border-t border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
+        <div class="space-y-3">
+          <p class="font-display font-extrabold text-white text-base tracking-tight">STOREFRONT VAULT</p>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Sovereign-grade bullion and strategic mineral custody across London &amp; the Midlands with real-time UK &amp; US payment settlement.
+          </p>
+        </div>
+        <div class="space-y-2">
+          <p class="font-semibold text-white">Platform</p>
+          <ul class="space-y-1.5 text-xs text-slate-400">
+            <li><a href="#minerals-showcase" class="hover:text-amber-400">Mineral Resources</a></li>
+            <li><a href="#services" class="hover:text-amber-400">Custody Services</a></li>
+            <li><a href="#how-it-works" class="hover:text-amber-400">How It Works</a></li>
+          </ul>
+        </div>
+        <div class="space-y-2">
+          <p class="font-semibold text-white">Client Access</p>
+          <ul class="space-y-1.5 text-xs text-slate-400">
+            <li><button type="button" onclick="openAuthModal('login')" class="hover:text-amber-400">Client Log In</button></li>
+            <li><button type="button" onclick="openAuthModal('signup')" class="hover:text-amber-400">Create Vault Account</button></li>
+            <li><button type="button" onclick="openDemoClientPortal()" class="hover:text-amber-400">Sample Client Overview</button></li>
+          </ul>
+        </div>
+        <div class="space-y-2">
+          <p class="font-semibold text-white">United Kingdom</p>
+          <p class="text-xs text-slate-400">24 Berkeley Square, London W1J 6HE</p>
+          <p class="text-xs text-slate-400">custody@storefrontvault.co.uk</p>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 pt-6 border-t border-slate-800/80 text-xs text-slate-400 flex flex-wrap justify-between gap-2">
+        <span>© <span id="footer-year">2026</span> StoreFront Vault. All rights reserved.</span>
+        <button type="button" onclick="openAdminGateModal()" class="text-slate-500 hover:text-amber-400 transition-colors">
+          Treasury Desk Sign-In
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- CLIENT PORTAL (OPENS DIRECTLY TO OVERVIEW)                            -->
+  <!-- ===================================================================== -->
+  <div id="client-portal" style="display: none;" class="min-h-screen bg-[#0F172A] text-white flex-col lg:flex-row">
+    <!-- Left Navigation Sidebar (No Admin Tab Exposed to Normal Users) -->
+    <aside class="w-full lg:w-72 bg-[#080D1A] border-b lg:border-b-0 lg:border-r border-slate-800 flex flex-col justify-between p-4 lg:p-5 shrink-0">
+      <div>
+        <div class="flex items-center justify-between gap-3 pb-4 border-b border-slate-800">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-lg bg-[#0F172A] p-1 ring-1 ring-amber-400/50 flex items-center justify-center">
+              <svg viewBox="0 0 48 48" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 3L41 10.5V23.5C41 34.2 33.7 41.8 24 45C14.3 41.8 7 34.2 7 23.5V10.5L24 3Z" stroke="#F59E0B" stroke-width="2.8" fill="#0B1120" />
+                <polygon points="24,14.5 32.5,24 24,33.5 15.5,24" fill="#F59E0B" />
+                <circle cx="24" cy="24" r="2.6" fill="#0F172A" />
+              </svg>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-sm text-white leading-none">STOREFRONT VAULT</p>
+              <p class="text-[11px] text-amber-400 font-medium mt-0.5">Client Portal</p>
+            </div>
+          </div>
+          <button type="button" onclick="returnToPublicSite()" class="text-xs px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 font-medium">
+            ← Website
+          </button>
+        </div>
+
+        <nav class="mt-4 flex lg:flex-col gap-1.5 overflow-x-auto pb-1 lg:pb-0">
+          <button type="button" data-portal-tab="overview" onclick="switchPortalTab('overview')" class="portal-nav-btn shrink-0 w-auto lg:w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors bg-[#D99B26] text-[#0F172A]">
+            <span>Overview</span>
+          </button>
+          <button type="button" data-portal-tab="shipping" onclick="switchPortalTab('shipping')" class="portal-nav-btn shrink-0 w-auto lg:w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors text-slate-200 hover:bg-slate-800">
+            <span>Shipping &amp; Payment</span>
+          </button>
+          <button type="button" data-portal-tab="allocate" onclick="switchPortalTab('allocate')" class="portal-nav-btn shrink-0 w-auto lg:w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors text-slate-200 hover:bg-slate-800">
+            <span>Allocate &amp; Deposit</span>
+          </button>
+          <button type="button" data-portal-tab="documents" onclick="switchPortalTab('documents')" class="portal-nav-btn shrink-0 w-auto lg:w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors text-slate-200 hover:bg-slate-800">
+            <span>Document Vault</span>
+            <span class="px-2 py-0.5 rounded-full text-xs font-bold bg-slate-900 text-amber-400">6</span>
+          </button>
+          <button type="button" data-portal-tab="messages" onclick="switchPortalTab('messages')" class="portal-nav-btn shrink-0 w-auto lg:w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors text-slate-200 hover:bg-slate-800">
+            <span>Messages</span>
+          </button>
+          <button type="button" data-portal-tab="settings" onclick="switchPortalTab('settings')" class="portal-nav-btn shrink-0 w-auto lg:w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors text-slate-200 hover:bg-slate-800">
+            <span>Settings</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="mt-4 lg:mt-6 pt-4 border-t border-slate-800 space-y-3">
+        <div class="flex items-center gap-3">
+          <div id="portal-avatar" class="w-10 h-10 rounded-full bg-[#F59E0B] text-[#0F172A] font-display font-extrabold flex items-center justify-center shrink-0">S</div>
+          <div class="min-w-0">
+            <p id="portal-user-name" class="text-sm font-bold text-white truncate">Sofia Condon</p>
+            <p id="portal-user-role" class="text-xs text-slate-400 truncate">Client Account • SFV-UK-84920</p>
+          </div>
+        </div>
+        <button type="button" onclick="logoutClient()" class="w-full py-2 px-3 rounded-xl border border-amber-400/50 text-amber-300 hover:bg-amber-500/10 text-xs font-bold transition-colors">
+          Sign Out
+        </button>
+        <p class="text-[11px] text-slate-500 text-center">StoreFront Vault v2.4</p>
+      </div>
+    </aside>
+
+    <!-- Main Portal Workspace -->
+    <main class="flex-1 bg-[#F8FAFC] text-[#0F172A] p-5 sm:p-8 overflow-y-auto">
+      <div class="max-w-6xl mx-auto">
+
+        <!-- 1. OVERVIEW TAB -->
+        <section id="portal-view-overview" class="portal-view space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-[#B45309]">Client Overview</p>
+              <h1 id="overview-welcome" class="font-display text-2xl sm:text-3xl font-extrabold text-[#0F172A]">Welcome, Sofia Condon</h1>
+              <p id="overview-subtitle" class="text-sm text-slate-600 mt-0.5">Vault ID: SFV-UK-84920 • Segregated UK Custody &amp; Real-Time Settlement</p>
+            </div>
+            <div class="flex items-center gap-2 bg-white border border-slate-200 rounded-xl p-1">
+              <button type="button" id="curr-btn-gbp" onclick="setOverviewCurrency('GBP')" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-[#0F172A] text-white">UK GBP (£)</button>
+              <button type="button" id="curr-btn-usd" onclick="setOverviewCurrency('USD')" class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-700 hover:bg-slate-100">US USD ($)</button>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-gradient-to-br from-[#0F172A] to-[#1E293B] text-white border border-slate-800 rounded-2xl p-5 shadow-md">
+              <p class="text-xs font-semibold text-slate-300">Total Vault Valuation</p>
+              <p id="kpi-total-value" class="font-display text-2xl font-extrabold text-amber-400 mt-1">£1,248,500.00</p>
+              <p class="text-xs text-emerald-300 font-semibold mt-1">100% Lloyd's Insured</p>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 card-elevated">
+              <p class="text-xs font-semibold text-slate-500">Allocated Bullion &amp; Minerals</p>
+              <p id="kpi-lots-count" class="font-display text-2xl font-extrabold text-[#0F172A] mt-1">4 Lots</p>
+              <p class="text-xs text-slate-600 mt-1">Segregated UK Vaults</p>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 card-elevated">
+              <p class="text-xs font-semibold text-slate-500">Available Settlement Cash</p>
+              <p id="kpi-cash-balance" class="font-display text-2xl font-extrabold text-[#B45309] mt-1">£84,200.00</p>
+              <p class="text-xs text-slate-600 mt-1">Ready for Instant Allocation</p>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 card-elevated">
+              <p class="text-xs font-semibold text-slate-500">Vault Certificates</p>
+              <p class="font-display text-2xl font-extrabold text-[#0F172A] mt-1">6 Verified</p>
+              <p class="text-xs text-slate-600 mt-1">Assay &amp; Insurance Ready</p>
+            </div>
+          </div>
+
+          <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+            <div class="px-5 py-4 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
+              <h2 class="font-display text-lg font-bold text-[#0F172A]">Allocated Custody Holdings</h2>
+              <div class="flex gap-3">
+                <button type="button" onclick="switchPortalTab('allocate')" class="text-xs font-bold text-[#0F172A] hover:underline">+ Deposit / Allocate Mineral</button>
+                <button type="button" onclick="switchPortalTab('shipping')" class="text-xs font-bold text-[#B45309] hover:underline">Fund via UK / US Rails →</button>
+              </div>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-slate-50 text-xs uppercase text-slate-500 border-b border-slate-200">
+                  <tr>
+                    <th class="py-3 px-5">Asset / Mineral Lot</th>
+                    <th class="py-3 px-5">Vault Location</th>
+                    <th class="py-3 px-5">Weight / Units</th>
+                    <th class="py-3 px-5">Valuation</th>
+                    <th class="py-3 px-5">Custody Status</th>
+                  </tr>
+                </thead>
+                <tbody id="overview-holdings-body" class="divide-y divide-slate-100"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. SHIPPING & REAL-TIME PAYMENT TAB (UK GBP & US USD) -->
+        <section id="portal-view-shipping" class="portal-view hidden space-y-6">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-[#B45309]">Real-Time Cross-Border Settlement</p>
+            <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-[#0F172A]">UK (£ GBP) &amp; US ($ USD) Payments</h1>
+            <p class="text-sm text-slate-600 mt-0.5">Execute real-time bank wires, Faster Payments, ACH, or instant card settlements into your segregated escrow balance.</p>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-2">
+              <button type="button" id="rail-tab-uk" onclick="switchPaymentRegion('UK')" class="px-4 py-2.5 rounded-xl text-sm font-bold bg-[#0F172A] text-white">
+                UK Payments (£ GBP)
+              </button>
+              <button type="button" id="rail-tab-us" onclick="switchPaymentRegion('US')" class="px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-[#0F172A] border border-slate-300">
+                US Payments ($ USD)
+              </button>
+            </div>
+            <span class="text-xs font-semibold px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">
+              ● Webhook &amp; Instant Gateway Clearing Enabled
+            </span>
+          </div>
+
+          <!-- UK Payment Panel -->
+          <div id="payment-panel-uk" class="grid lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-6 bg-white border border-slate-200 rounded-2xl p-6 space-y-4">
+              <h2 class="font-display text-lg font-bold text-[#0F172A]">UK Segregated Escrow (Barclays London)</h2>
+              <div class="bg-[#F8FAFC] border border-slate-200 rounded-xl p-4 space-y-2 text-xs sm:text-sm">
+                <div class="flex justify-between"><span class="text-slate-500">Beneficiary:</span><span class="font-semibold">StoreFront Vault Client Escrow Ltd</span></div>
+                <div class="flex justify-between"><span class="text-slate-500">Sort Code:</span><span class="font-mono font-bold">20-26-78</span></div>
+                <div class="flex justify-between"><span class="text-slate-500">Account Number:</span><span class="font-mono font-bold">31037919</span></div>
+                <div class="flex justify-between"><span class="text-slate-500">SWIFT / BIC:</span><span class="font-mono font-bold">BARCGB22</span></div>
+              </div>
+              <form id="uk-payment-form" onsubmit="handlePaymentSubmit(event, 'UK', '£')" class="space-y-3">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">UK Settlement Rail</label>
+                  <select id="uk-rail-select" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <option value="UK Faster Payments (FPS) — Instant">UK Faster Payments (FPS) — Near-Instant (£0.00)</option>
+                    <option value="Bank of England CHAPS — Same-Day">Bank of England CHAPS — Same-Day (£25.00)</option>
+                    <option value="UK Instant Card / Open Banking Checkout">UK Instant Card / Open Banking Checkout</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">Amount (GBP £)</label>
+                  <input id="uk-amount-input" type="number" step="0.01" min="50" required placeholder="25000.00" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">Payment Reference / Purpose</label>
+                  <input id="uk-note-input" type="text" required placeholder="Gold Bullion Allocation or Custody Fee" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+                </div>
+                <button type="submit" class="w-full py-3 rounded-xl bg-[#F59E0B] hover:bg-amber-400 text-[#0F172A] font-bold text-sm">
+                  Authorize &amp; Process UK (£) Payment
+                </button>
+              </form>
+            </div>
+
+            <div class="lg:col-span-6 bg-white border border-slate-200 rounded-2xl p-6 space-y-4">
+              <h2 class="font-display text-lg font-bold text-[#0F172A]">Real-Time Clearing Architecture</h2>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                When you authorize a UK (£) or US ($) payment, StoreFront Vault generates a unique cryptographic reference and listens on <code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded">/api/payments/webhook/</code> for instant bank/Stripe confirmation.
+              </p>
+              <div class="bg-[#0F172A] text-white rounded-xl p-4 space-y-2 text-xs">
+                <p class="text-amber-400 font-bold uppercase">Live Settlement Speed</p>
+                <p>• UK Faster Payments &amp; Instant Card: Credits Available Cash in real time.</p>
+                <p>• CHAPS &amp; High-Value Escrow: Same-day finality with automated receipt.</p>
+                <p>• Every transaction is written to the Django PostgreSQL/SQLite ledger.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- US Payment Panel -->
+          <div id="payment-panel-us" class="hidden grid lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-6 bg-white border border-slate-200 rounded-2xl p-6 space-y-4">
+              <h2 class="font-display text-lg font-bold text-[#0F172A]">US Segregated Escrow (JPMorgan New York)</h2>
+              <div class="bg-[#F8FAFC] border border-slate-200 rounded-xl p-4 space-y-2 text-xs sm:text-sm">
+                <div class="flex justify-between"><span class="text-slate-500">Beneficiary Bank:</span><span class="font-semibold">JPMorgan Chase Bank, N.A. (NY)</span></div>
+                <div class="flex justify-between"><span class="text-slate-500">ABA Routing:</span><span class="font-mono font-bold">021000021</span></div>
+                <div class="flex justify-between"><span class="text-slate-500">Account Number:</span><span class="font-mono font-bold">8849201742</span></div>
+                <div class="flex justify-between"><span class="text-slate-500">SWIFT / BIC:</span><span class="font-mono font-bold">CHASUS33</span></div>
+              </div>
+              <form id="us-payment-form" onsubmit="handlePaymentSubmit(event, 'US', '$')" class="space-y-3">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">US Settlement Rail</label>
+                  <select id="us-rail-select" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <option value="US Fedwire Domestic Wire — Same-Day">US Fedwire Domestic Wire — Same-Day ($25.00)</option>
+                    <option value="US ACH Electronic Transfer — Direct">US ACH Electronic Transfer ($0.00)</option>
+                    <option value="US Stripe / Corporate Card Instant">US Stripe / Corporate Card Instant</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">Amount (USD $)</label>
+                  <input id="us-amount-input" type="number" step="0.01" min="50" required placeholder="35000.00" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">Payment Reference / Purpose</label>
+                  <input id="us-note-input" type="text" required placeholder="USD Strategic Mineral Allocation" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+                </div>
+                <button type="submit" class="w-full py-3 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-white font-bold text-sm">
+                  Authorize &amp; Process US ($) Payment
+                </button>
+              </form>
+            </div>
+
+            <div class="lg:col-span-6 bg-white border border-slate-200 rounded-2xl p-6 space-y-4">
+              <h2 class="font-display text-lg font-bold text-[#0F172A]">US Cross-Border Settlement Notes</h2>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                US USD ($) wires, ACH transfers, and Stripe card charges automatically convert at live institutional FX rates into your Vault Cash Balance.
+              </p>
+              <div class="bg-[#0F172A] text-white rounded-xl p-4 space-y-2 text-xs">
+                <p class="text-amber-400 font-bold uppercase">US Settlement SLA</p>
+                <p>• Fedwire &amp; Card Checkout: Instant webhook reconciliation.</p>
+                <p>• Automated Clearing House (ACH): Verified electronic debit.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Unified Payment Ledger -->
+          <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+            <div class="px-5 py-4 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
+              <h2 class="font-display text-lg font-bold text-[#0F172A]">Live UK &amp; US Payment Settlement Ledger</h2>
+              <button type="button" onclick="simulateIncomingRealtimePayment()" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold">
+                Test Real-Time Bank/Stripe Webhook
+              </button>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-slate-50 text-xs uppercase text-slate-500 border-b border-slate-200">
+                  <tr>
+                    <th class="py-3 px-5">Reference</th>
+                    <th class="py-3 px-5">Region / Rail</th>
+                    <th class="py-3 px-5">Details</th>
+                    <th class="py-3 px-5">Amount</th>
+                    <th class="py-3 px-5">Status</th>
+                  </tr>
+                </thead>
+                <tbody id="payments-ledger-body" class="divide-y divide-slate-100"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. ALLOCATE & DEPOSIT MINERALS TAB -->
+        <section id="portal-view-allocate" class="portal-view hidden space-y-6">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-[#B45309]">Vault Intake &amp; Allocation</p>
+            <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-[#0F172A]">Allocate &amp; Deposit Minerals / Bullion</h1>
+            <p class="text-sm text-slate-600 mt-0.5">Deposit physical gold or strategic minerals into a UK vault, or purchase/allocate lots directly from your available cash balance.</p>
+          </div>
+
+          <div class="grid lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-7 bg-white border border-slate-200 rounded-2xl p-6 space-y-4">
+              <h2 class="font-display text-lg font-bold text-[#0F172A]">Submit Mineral / Bullion Allocation</h2>
+              <form id="client-allocate-form" onsubmit="handleClientAllocateOrDeposit(event)" class="space-y-4">
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Custody Action</label>
+                    <select id="alloc-action-type" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                      <option value="Allocate From Settlement Balance">Allocate From Available Cash Balance</option>
+                      <option value="Deposit Physical Mineral / Bullion">Deposit Physical Mineral / Bullion</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Mineral / Precious Metal</label>
+                    <select id="alloc-mineral-type" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                      <option value="LBMA Fine Gold Bullion (999.9)">LBMA Fine Gold Bullion (999.9)</option>
+                      <option value="Alluvial Gold Nugget Lot (Assayed)">Alluvial Gold Nugget Lot (Assayed)</option>
+                      <option value="GIA-Certified Loose Diamonds">GIA-Certified Loose Diamonds</option>
+                      <option value="Precious Rubies & Heritage Estate Lot">Precious Rubies &amp; Heritage Estate Lot</option>
+                      <option value="Crystalline Tourmaline & Rare Earths">Crystalline Tourmaline &amp; Rare Earths</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Lot / Serial Reference</label>
+                    <input id="alloc-lot-ref" type="text" required placeholder="e.g. Lot #SFV-904 • 999.9 Fine" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Weight / Quantity</label>
+                    <input id="alloc-weight" type="text" required placeholder="e.g. 2.50 kg or 100 oz" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Target UK Vault Facility</label>
+                    <select id="alloc-vault-facility" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                      <option value="London Mayfair Vault">London Mayfair Vault</option>
+                      <option value="City of London Vault">City of London Vault</option>
+                      <option value="Birmingham Midlands Facility">Birmingham Midlands Facility</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Valuation (GBP £)</label>
+                    <input id="alloc-valuation-gbp" type="number" step="0.01" min="100" required placeholder="25000.00" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+                  </div>
+                </div>
+
+                <button type="submit" class="w-full py-3 rounded-xl bg-[#F59E0B] hover:bg-amber-400 text-[#0F172A] font-bold text-sm">
+                  Confirm Vault Allocation / Deposit
+                </button>
+                <p id="alloc-feedback" class="hidden text-sm font-medium rounded-xl px-4 py-2.5"></p>
+              </form>
+            </div>
+
+            <div class="lg:col-span-5 bg-white border border-slate-200 rounded-2xl p-6 space-y-4">
+              <h2 class="font-display text-lg font-bold text-[#0F172A]">Segregated Allocation Rules</h2>
+              <div class="space-y-3 text-sm text-slate-600 leading-relaxed">
+                <p><strong class="text-[#0F172A]">Cash Allocation:</strong> Deducts directly from your settled UK (£) / US ($) cash balance and locks serial-numbered bullion or mineral lots in your Overview table.</p>
+                <p><strong class="text-[#0F172A]">Physical Intake:</strong> Registers incoming armored deliveries for ultrasonic/XRF assay and issues a custody certificate.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. DOCUMENT VAULT TAB -->
+        <section id="portal-view-documents" class="portal-view hidden space-y-6">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-[#B45309]">Custody Records</p>
+            <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-[#0F172A]">Document Vault (6)</h1>
+          </div>
+          <div id="documents-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+          <div id="doc-preview-panel" class="hidden bg-white border border-slate-300 rounded-2xl p-6 space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 id="doc-preview-title" class="font-display text-lg font-bold text-[#0F172A]"></h3>
+              <button type="button" onclick="closeDocPreview()" class="text-xs font-bold text-slate-600 hover:text-[#0F172A]">Close [✕]</button>
+            </div>
+            <p id="doc-preview-meta" class="text-xs text-slate-500"></p>
+            <p id="doc-preview-body" class="text-sm text-slate-700 leading-relaxed bg-[#F8FAFC] p-4 rounded-xl border border-slate-200"></p>
+          </div>
+        </section>
+
+        <!-- 5. MESSAGES TAB -->
+        <section id="portal-view-messages" class="portal-view hidden space-y-6">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-[#B45309]">Direct Custody Desk</p>
+            <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-[#0F172A]">Messages</h1>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-2xl p-6 space-y-4">
+            <div id="messages-thread" class="space-y-3 max-h-96 overflow-y-auto pr-1"></div>
+            <form id="portal-message-form" onsubmit="handleMessageSubmit(event)" class="flex gap-2 pt-3 border-t border-slate-200">
+              <input id="portal-message-input" type="text" required placeholder="Message your London custody specialist..." class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+              <button type="submit" class="px-5 py-2.5 rounded-xl bg-[#F59E0B] hover:bg-amber-400 text-[#0F172A] font-bold text-sm">Send</button>
+            </form>
+          </div>
+        </section>
+
+        <!-- 6. SETTINGS TAB -->
+        <section id="portal-view-settings" class="portal-view hidden space-y-6">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-[#B45309]">Account Preferences</p>
+            <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-[#0F172A]">Client Details &amp; Settings</h1>
+          </div>
+          <form id="portal-settings-form" onsubmit="handleSettingsSubmit(event)" class="bg-white border border-slate-200 rounded-2xl p-6 max-w-2xl space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Full Name</label>
+              <input id="settings-name" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Email Address</label>
+              <input id="settings-email" type="email" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Company / Entity</label>
+              <input id="settings-company" type="text" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Default Valuation Currency</label>
+              <select id="settings-currency" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                <option value="GBP">UK Pound Sterling (£ GBP)</option>
+                <option value="USD">US Dollar ($ USD)</option>
+              </select>
+            </div>
+            <button type="submit" class="px-6 py-3 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-white font-bold text-sm">Save Client Details</button>
+            <p id="settings-feedback" class="hidden text-sm font-medium text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-2.5"></p>
+          </form>
+        </section>
+
+        <!-- 7. HIDDEN TREASURY / ADMIN PORTAL (UNLOCKED ONLY VIA PASSCODE) -->
+        <section id="portal-view-admin" class="portal-view hidden space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-[#B45309]">Restricted Treasury Operations</p>
+              <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-[#0F172A]">Admin &amp; Treasury Control Portal</h1>
+              <p class="text-sm text-slate-600 mt-0.5">Hidden from normal users. Reconcile UK/US settlements, allocate vault lots, and audit Django database activity.</p>
+            </div>
+            <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-900 text-xs font-semibold text-amber-300 border border-slate-700">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span id="api-connection-text">Django Backend Ready (http://127.0.0.1:8000/api)</span>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-white border border-slate-200 rounded-2xl p-5">
+              <p class="text-xs font-semibold text-slate-500">Active Vault Clients</p>
+              <p id="admin-kpi-clients" class="font-display text-2xl font-extrabold text-[#0F172A] mt-1">1 Active</p>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-2xl p-5">
+              <p class="text-xs font-semibold text-slate-500">Pending Settlements</p>
+              <p id="admin-kpi-pending" class="font-display text-2xl font-extrabold text-[#B45309] mt-1">0</p>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-2xl p-5">
+              <p class="text-xs font-semibold text-slate-500">Settled Transactions</p>
+              <p id="admin-kpi-settled" class="font-display text-2xl font-extrabold text-emerald-700 mt-1">3</p>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-2xl p-5">
+              <p class="text-xs font-semibold text-slate-500">Django Admin</p>
+              <p class="font-display text-lg font-extrabold text-[#0F172A] mt-1">/admin/ Active</p>
+            </div>
+          </div>
+
+          <div class="grid lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 bg-white border border-slate-200 rounded-2xl p-6 space-y-4">
+              <h2 class="font-display text-lg font-bold text-[#0F172A]">Treasury Mineral / Bullion Allocation</h2>
+              <form id="admin-allocate-form" onsubmit="handleAdminAllocateSubmit(event)" class="space-y-3">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">Asset &amp; Serial Description</label>
+                  <input id="admin-lot-name" type="text" required placeholder="1kg LBMA Gold Bar (#SFV-9910)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">UK Vault Location</label>
+                  <select id="admin-lot-location" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <option value="London Mayfair Vault">London Mayfair Vault</option>
+                    <option value="City of London Vault">City of London Vault</option>
+                    <option value="Birmingham Midlands Facility">Birmingham Midlands Facility</option>
+                  </select>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Weight / Units</label>
+                    <input id="admin-lot-qty" type="text" required placeholder="1.00 kg (999.9)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Valuation (GBP £)</label>
+                    <input id="admin-lot-gbp" type="number" step="0.01" min="100" required placeholder="68500.00" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+                  </div>
+                </div>
+                <button type="submit" class="w-full py-3 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-white font-bold text-sm">
+                  Allocate Lot to Client Vault
+                </button>
+              </form>
+            </div>
+
+            <div class="lg:col-span-7 bg-white border border-slate-200 rounded-2xl overflow-hidden">
+              <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between">
+                <h2 class="font-display text-lg font-bold text-[#0F172A]">Treasury Payment Approval Queue</h2>
+                <span class="text-xs font-mono text-slate-500">/api/admin/payments/approve/</span>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm">
+                  <thead class="bg-slate-50 text-xs uppercase text-slate-500 border-b border-slate-200">
+                    <tr>
+                      <th class="py-3 px-4">Ref</th>
+                      <th class="py-3 px-4">Rail</th>
+                      <th class="py-3 px-4">Amount</th>
+                      <th class="py-3 px-4">Status</th>
+                      <th class="py-3 px-4">Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="admin-payments-body" class="divide-y divide-slate-100"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white border border-slate-200 rounded-2xl p-5 space-y-3">
+            <h2 class="font-display text-base font-bold text-[#0F172A]">Real-Time Custody &amp; Settlement Audit Stream</h2>
+            <div id="admin-audit-log" class="bg-[#080D1A] text-emerald-300 font-mono text-xs rounded-xl p-4 space-y-1.5 max-h-48 overflow-y-auto"></div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- HIDDEN ADMIN ACCESS GATE MODAL                                        -->
+  <!-- ===================================================================== -->
+  <div id="admin-gate-modal" style="display: none;" class="fixed inset-0 z-50 bg-slate-950/75 items-center justify-center p-4">
+    <div class="bg-white text-[#0F172A] rounded-2xl max-w-sm w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-[#B45309]">Restricted Treasury Desk</p>
+          <h2 class="font-display text-lg font-extrabold text-[#0F172A]">Admin Portal Sign-In</h2>
+        </div>
+        <button type="button" onclick="closeAdminGateModal()" class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100">✕</button>
+      </div>
+      <p class="text-xs text-slate-600">
+        Hidden from normal user navigation. Enter Treasury Passcode (<span class="font-mono font-bold">VAULT-ADMIN-2026</span>) or open Django Admin at <span class="font-mono">/admin/</span>.
+      </p>
+      <form onsubmit="handleAdminGateSubmit(event)" class="space-y-3">
+        <input id="admin-passcode-input" type="password" required placeholder="Enter Treasury Passcode" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+        <p id="admin-gate-error" class="hidden text-xs font-semibold text-red-600">Invalid treasury passcode.</p>
+        <button type="submit" class="w-full py-2.5 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-white font-bold text-sm">
+          Unlock Admin Portal
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- AUTHENTICATION MODAL (LOG IN / CREATE ACCOUNT)                        -->
+  <!-- ===================================================================== -->
+  <div id="auth-modal" style="display: none;" class="fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs items-center justify-center p-4">
+    <div class="bg-white text-[#0F172A] rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200 space-y-5">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-[#B45309]">StoreFront Vault Access</p>
+          <h2 id="auth-modal-heading" class="font-display text-xl font-extrabold text-[#0F172A]">Log In to Client Portal</h2>
+        </div>
+        <button type="button" onclick="closeAuthModal()" class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100" aria-label="Close modal">✕</button>
+      </div>
+
+      <div class="grid grid-cols-2 gap-1.5 bg-slate-100 p-1 rounded-xl">
+        <button type="button" id="tab-login" onclick="switchAuthTab('login')" class="py-2 rounded-lg text-xs font-bold bg-[#0F172A] text-white">Log In</button>
+        <button type="button" id="tab-signup" onclick="switchAuthTab('signup')" class="py-2 rounded-lg text-xs font-bold text-slate-700 hover:text-[#0F172A]">Create Account</button>
+      </div>
+
+      <form id="login-form" onsubmit="handleLoginSubmit(event)" class="space-y-3.5">
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Email or Vault ID</label>
+          <input id="login-identifier" type="text" required placeholder="sofia@storefrontvault.co.uk or SFV-UK-84920" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Password</label>
+          <input id="login-password" type="password" required placeholder="Enter your password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+        </div>
+        <button type="submit" class="w-full py-3 rounded-xl bg-[#F59E0B] hover:bg-amber-400 text-[#0F172A] font-bold text-sm">
+          Log In &amp; Open Overview
+        </button>
+        <button type="button" onclick="openDemoClientPortal()" class="w-full py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold text-xs">
+          Instant Demo Login (Sofia Condon • SFV-UK-84920)
+        </button>
+      </form>
+
+      <form id="signup-form" onsubmit="handleSignupSubmit(event)" class="hidden space-y-3.5">
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Account Type</label>
+          <select id="signup-type" onchange="toggleSignupCompany()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+            <option value="Individual Private Client">Individual Private Client</option>
+            <option value="Corporate / SME">Corporate / SME</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Full Name</label>
+          <input id="signup-name" type="text" required placeholder="Oliver Bennett" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+        </div>
+        <div id="signup-company-wrap" class="hidden">
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Company Name</label>
+          <input id="signup-company" type="text" placeholder="Bennett Minerals Ltd" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Email Address</label>
+          <input id="signup-email" type="email" required placeholder="oliver@bennettminerals.co.uk" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Create Password</label>
+          <input id="signup-password" type="password" minlength="6" required placeholder="Minimum 6 characters" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+        </div>
+        <button type="submit" class="w-full py-3 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-white font-bold text-sm">
+          Create Account &amp; Go to Overview
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
